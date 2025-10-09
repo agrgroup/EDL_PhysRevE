@@ -1,5 +1,6 @@
-# EDL Modelling
-Data with matlab code for regenerating plots shown in manuscript: "Near-Electrode Anion Dehydration and Field-Dependent Dielectric Response Govern Double Layer Capacitance"
+# EDL Modeling
+This repository contains the data for regenerating the plots shown in the article:
 
-Each file is named with prefix corresponding to the figure number. Additionally figures found in the SI have a S prefix appended before the number.
+Hari Ramakrishnan Sudhakar, Ankur Gupta, and Ananth Govind Rajan, "Near-Electrode Anion Dehydration and Field-Dependent Dielectric Response Govern Double Layer Capacitance", Physical Review E (2025)
 
+Each file is named with the prefix corresponding to the figure number. Additionally, figures found in the supplemental material have an S prefix appended before the number.
